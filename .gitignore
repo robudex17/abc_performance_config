@@ -1,0 +1,4 @@
+echo "*/secret.yaml" >> .gitignore
+git add .gitignore
+git commit -m "exclude secret.yaml from git"
+git push"*/secret.yaml" 
