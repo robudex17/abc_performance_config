@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: backend-config
+  namespace: default
+data:
+  PORT: "8080"
+  DB_HOST: "192.168.1.100"   #change this to your database host
+  DB_NAME: "devops_db"       #change this to your database name
+  S3_ENDPOINT: "192.168.1.100" #change this to your S3 endpoint
+  S3_PORT: "9000"
+  S3_BUCKET: "sbtph-images"  #change this to your S3 bucket name
