@@ -5,6 +5,6 @@ metadata:
   namespace: default
 data:
   NITRO_PORT: "3000"
-  NUXT_PUBLIC_API_URL: "http://<YOUR_PUBLIC_IP>:30080/api"
-  NUXT_PUBLIC_SOCKET_IO_URL: "http://<YOUR_PUBLIC_IP>:30080"
-  NUXT_IMAGE_BASE_URL: "http://192.168.1.254:9000"
+  NUXT_PUBLIC_API_URL: "http://210.1.86.213:30080/api"
+  NUXT_PUBLIC_SOCKET_IO_URL: "http://210.1.86.213:30080"
+  
