@@ -4,7 +4,7 @@ metadata:
   name: frontend-config
   namespace: default
 data:
-  NITRO_PORT: "3000"
-  NUXT_PUBLIC_API_URL: "http://210.1.86.213:30080/api"
-  NUXT_PUBLIC_SOCKET_IO_URL: "http://210.1.86.213:30080"
+  NITRO_PORT: "3000" #change this to your frontend port
+  NUXT_PUBLIC_API_URL: "http://210.1.86.213:30080/api" #Change me to your backend API URL
+  NUXT_PUBLIC_SOCKET_IO_URL: "http://210.1.86.213:30080" #Change me to your backend socket.io URL
   
