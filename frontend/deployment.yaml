@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: robudex17/frontend-performance-abc:35f671c
+          image: robudex17/frontend-performance-abc:e85c56b
           ports:
             - containerPort: 3000
           envFrom:
