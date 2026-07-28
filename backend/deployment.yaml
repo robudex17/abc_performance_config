@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: robudex17/backend-performance-abc:7f17405
+          image: robudex17/backend-performance-abc:cca4513
           ports:
             - containerPort: 8080 #change this to your backend port
           envFrom:
